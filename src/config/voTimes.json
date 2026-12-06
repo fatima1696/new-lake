@@ -1,0 +1,5 @@
+{
+  "_note": "Fill from scripts/make_vo.py or measure your own recording: starts/ends in seconds per sentence. Empty = use estimates.",
+  "starts": [],
+  "ends": []
+}

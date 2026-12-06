@@ -1,0 +1,353 @@
+{
+  "duration": 123.43333333333334,
+  "usingMeasuredVo": false,
+  "sentences": [
+    {
+      "text": "In 1986, about 1,700 people died near a quiet lake in Cameroon.",
+      "tone": "grave",
+      "gap": 1,
+      "rate": 0.82,
+      "edgeRate": "-16%",
+      "edgePitch": "-4Hz",
+      "note": "low, slow: the human cost",
+      "start": 0.9,
+      "end": 6.758880918220948
+    },
+    {
+      "text": "It was not a flood.",
+      "tone": "calm",
+      "gap": 0.9,
+      "rate": 0.94,
+      "edgeRate": "-6%",
+      "edgePitch": "+0Hz",
+      "note": "steady, unhurried",
+      "start": 7.758880918220948,
+      "end": 9.964821677503384
+    },
+    {
+      "text": "Lake Nyos sits inside an old volcanic crater.",
+      "tone": "curious",
+      "gap": 0.6,
+      "rate": 1,
+      "edgeRate": "+0%",
+      "edgePitch": "+1Hz",
+      "note": "light, explanatory",
+      "start": 10.864821677503384,
+      "end": 14.122076579464169
+    },
+    {
+      "text": "Deep below it, volcanic rock slowly leaks carbon dioxide.",
+      "tone": "curious",
+      "gap": 0.5,
+      "rate": 1,
+      "edgeRate": "+0%",
+      "edgePitch": "+1Hz",
+      "note": "light, explanatory",
+      "start": 14.722076579464169,
+      "end": 18.37148834417005
+    },
+    {
+      "text": "The gas dissolves into the bottom water, like fizz in a sealed bottle.",
+      "tone": "playful",
+      "gap": 0.6,
+      "rate": 1.04,
+      "edgeRate": "+4%",
+      "edgePitch": "+2Hz",
+      "note": "the familiar soda-bottle comparison",
+      "start": 18.87148834417005,
+      "end": 23.893449128483777
+    },
+    {
+      "text": "The deep water is under heavy pressure, so it holds a lot of gas.",
+      "tone": "curious",
+      "gap": 0.5,
+      "rate": 1,
+      "edgeRate": "+0%",
+      "edgePitch": "+1Hz",
+      "note": "light, explanatory",
+      "start": 24.49344912848378,
+      "end": 30.10364520691515
+    },
+    {
+      "text": "Year after year, the amount builds up.",
+      "tone": "build",
+      "gap": 0.7,
+      "rate": 1.06,
+      "edgeRate": "+5%",
+      "edgePitch": "+2Hz",
+      "note": "tension rising",
+      "start": 30.60364520691515,
+      "end": 33.3133603382507
+    },
+    {
+      "text": "The surface looks calm and clear.",
+      "tone": "calm",
+      "gap": 0.7,
+      "rate": 0.94,
+      "edgeRate": "-6%",
+      "edgePitch": "+0Hz",
+      "note": "steady, unhurried",
+      "start": 34.013360338250706,
+      "end": 36.636489249389626
+    },
+    {
+      "text": "But the bottom layer is full of dissolved gas.",
+      "tone": "build",
+      "gap": 0.9,
+      "rate": 1.06,
+      "edgeRate": "+5%",
+      "edgePitch": "+2Hz",
+      "note": "tension rising",
+      "start": 37.33648924938963,
+      "end": 40.7861229896782
+    },
+    {
+      "text": "One night in August, something disturbed the water.",
+      "tone": "hushed",
+      "gap": 0.8,
+      "rate": 0.84,
+      "edgeRate": "-14%",
+      "edgePitch": "-3Hz",
+      "note": "quiet, almost a whisper: the invisible danger",
+      "start": 41.686122989678196,
+      "end": 45.540950253917224
+    },
+    {
+      "text": "A landslide, or a sudden temperature change, may have done it.",
+      "tone": "curious",
+      "gap": 0.6,
+      "rate": 1,
+      "edgeRate": "+0%",
+      "edgePitch": "+1Hz",
+      "note": "light, explanatory",
+      "start": 46.34095025391722,
+      "end": 50.7746757441133
+    },
+    {
+      "text": "Gas-rich water rose from the bottom.",
+      "tone": "build",
+      "gap": 0.4,
+      "rate": 1.06,
+      "edgeRate": "+5%",
+      "edgePitch": "+2Hz",
+      "note": "tension rising",
+      "start": 51.374675744113304,
+      "end": 53.71443157097235
+    },
+    {
+      "text": "As it rose, the pressure dropped.",
+      "tone": "build",
+      "gap": 0.4,
+      "rate": 1.06,
+      "edgeRate": "+5%",
+      "edgePitch": "+2Hz",
+      "note": "tension rising",
+      "start": 54.11443157097235,
+      "end": 56.4541873978314
+    },
+    {
+      "text": "The gas came out of the water all at once.",
+      "tone": "urgent",
+      "gap": 0.7,
+      "rate": 1.12,
+      "edgeRate": "+10%",
+      "edgePitch": "+3Hz",
+      "note": "the event itself",
+      "start": 56.854187397831396,
+      "end": 60.475587958055485
+    },
+    {
+      "text": "Like opening a shaken soda bottle.",
+      "tone": "playful",
+      "gap": 1,
+      "rate": 1.04,
+      "edgeRate": "+4%",
+      "edgePitch": "+2Hz",
+      "note": "the familiar soda-bottle comparison",
+      "start": 61.17558795805549,
+      "end": 63.55803139696952
+    },
+    {
+      "text": "A huge cloud of carbon dioxide spilled over the crater rim.",
+      "tone": "grave",
+      "gap": 0.7,
+      "rate": 0.82,
+      "edgeRate": "-16%",
+      "edgePitch": "-4Hz",
+      "note": "low, slow: the human cost",
+      "start": 64.55803139696951,
+      "end": 69.93867223867204
+    },
+    {
+      "text": "Carbon dioxide is heavier than air.",
+      "tone": "curious",
+      "gap": 0.6,
+      "rate": 1,
+      "edgeRate": "+0%",
+      "edgePitch": "+1Hz",
+      "note": "light, explanatory",
+      "start": 70.63867223867204,
+      "end": 73.11161341514263
+    },
+    {
+      "text": "So the cloud did not rise. It flowed downhill, along the valleys.",
+      "tone": "calm",
+      "gap": 0.6,
+      "rate": 0.94,
+      "edgeRate": "-6%",
+      "edgePitch": "+0Hz",
+      "note": "steady, unhurried",
+      "start": 73.71161341514262,
+      "end": 78.83787123742047
+    },
+    {
+      "text": "It reached villages up to 25 kilometers away.",
+      "tone": "grave",
+      "gap": 1,
+      "rate": 0.82,
+      "edgeRate": "-16%",
+      "edgePitch": "-4Hz",
+      "note": "low, slow: the human cost",
+      "start": 79.43787123742047,
+      "end": 83.38379184956777
+    },
+    {
+      "text": "You can't see or smell carbon dioxide.",
+      "tone": "hushed",
+      "gap": 1,
+      "rate": 0.84,
+      "edgeRate": "-14%",
+      "edgePitch": "-3Hz",
+      "note": "quiet, almost a whisper: the invisible danger",
+      "start": 84.38379184956777,
+      "end": 87.77176570577691
+    },
+    {
+      "text": "People breathing it lost oxygen without any warning.",
+      "tone": "grave",
+      "gap": 1.1,
+      "rate": 0.82,
+      "edgeRate": "-16%",
+      "edgePitch": "-4Hz",
+      "note": "low, slow: the human cost",
+      "start": 88.77176570577691,
+      "end": 92.71768631792422
+    },
+    {
+      "text": "Thousands of animals died too.",
+      "tone": "grave",
+      "gap": 1.5,
+      "rate": 0.82,
+      "edgeRate": "-16%",
+      "edgePitch": "-4Hz",
+      "note": "low, slow: the human cost",
+      "start": 93.81768631792421,
+      "end": 96.32888670051628
+    },
+    {
+      "text": "Later, scientists found a way to prevent it.",
+      "tone": "hopeful",
+      "gap": 0.7,
+      "rate": 0.96,
+      "edgeRate": "-4%",
+      "edgePitch": "+3Hz",
+      "note": "relief, solutions",
+      "start": 97.82888670051628,
+      "end": 101.21686055672544
+    },
+    {
+      "text": "They placed a long pipe in the lake, reaching down to the gas-rich layer.",
+      "tone": "hopeful",
+      "gap": 0.6,
+      "rate": 0.96,
+      "edgeRate": "-4%",
+      "edgePitch": "+3Hz",
+      "note": "relief, solutions",
+      "start": 101.91686055672544,
+      "end": 107.75581480509145
+    },
+    {
+      "text": "Water rises through the pipe on its own, and the gas escapes slowly.",
+      "tone": "hopeful",
+      "gap": 0.8,
+      "rate": 0.96,
+      "edgeRate": "-4%",
+      "edgePitch": "+3Hz",
+      "note": "relief, solutions",
+      "start": 108.35581480509144,
+      "end": 113.78627232143131
+    },
+    {
+      "text": "The lake is still there.",
+      "tone": "calm",
+      "gap": 0.9,
+      "rate": 0.94,
+      "edgeRate": "-6%",
+      "edgePitch": "+0Hz",
+      "note": "steady, unhurried",
+      "start": 114.58627232143131,
+      "end": 116.79221308071375
+    },
+    {
+      "text": "It just releases its gas slowly now.",
+      "tone": "settle",
+      "gap": 0,
+      "rate": 0.8,
+      "edgeRate": "-18%",
+      "edgePitch": "-2Hz",
+      "note": "closing, falling pitch",
+      "start": 117.69221308071376,
+      "end": 121.24358562973336
+    }
+  ],
+  "music": {
+    "night": [
+      41.486122989678194,
+      43.686122989678196
+    ],
+    "erupt": 59.0541873978314,
+    "hush": [
+      84.38379184956777,
+      97.82888670051628
+    ],
+    "dawn": [
+      95.41768631792421,
+      101.02888670051628
+    ]
+  },
+  "fileDur": {
+    "bird-call.wav": 1.2,
+    "wave-lap.wav": 1.8,
+    "pressure-creak.wav": 3,
+    "glass-tap.wav": 0.6,
+    "tick-soft.wav": 0.2,
+    "night-swell.wav": 3.5,
+    "rock-slide.wav": 2.4,
+    "splash-big.wav": 1.8,
+    "cold-gust.wav": 2.4,
+    "drip.wav": 0.5,
+    "gas-surge.wav": 3.2,
+    "bottle-shake.wav": 1.8,
+    "bottle-pop.wav": 1.3,
+    "sink-sigh.wav": 2.4,
+    "light-off.wav": 0.5,
+    "dawn-swell.wav": 4.5,
+    "pipe-clunk.wav": 1.2,
+    "puff-soft.wav": 1.6
+  },
+  "loops": [
+    "day-amb.wav",
+    "water-lap.wav",
+    "crickets.wav",
+    "rumble-deep.wav",
+    "seep-bubbles.wav",
+    "sub-hum.wav",
+    "bubble-stream.wav",
+    "fizz-roar.wav",
+    "gas-flow.wav",
+    "ghost-air.wav",
+    "drone-low.wav",
+    "water-gush.wav",
+    "gas-hiss.wav"
+  ]
+}

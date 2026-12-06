@@ -1,0 +1,46 @@
+name: Render Lake Nyos
+on:
+  workflow_dispatch:
+    inputs:
+      frames:
+        description: 'Frame range for a test render (e.g. 1500-1650). Empty = full video.'
+        required: false
+        default: '1500-1650'
+      voice:
+        description: 'edge-tts voice'
+        required: false
+        default: 'en-US-AndrewNeural'
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install (no lockfile, so npm install)
+        run: npm install
+      - name: Python audio deps
+        run: pip install --break-system-packages numpy scipy edge-tts || pip install numpy scipy edge-tts
+      - name: ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Validate (camera, captions, sound plan, physics)
+        run: npm run validate
+      - name: Narration (expressive, per-sentence tone), then re-time everything to it
+        env:
+          VOICE: ${{ inputs.voice }}
+        run: npm run audio
+      - name: Re-validate with the measured voice timing
+        run: npm run validate
+      - name: Render
+        run: |
+          if [ -n "${{ inputs.frames }}" ]; then
+            npx remotion render src/index.ts LakeNyos out/nyos.mp4 --gl=swangle --concurrency=2 --frames=${{ inputs.frames }}
+          else
+            npx remotion render src/index.ts LakeNyos out/nyos.mp4 --scale=1.5 --gl=swangle --concurrency=2
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lake-nyos
+          path: out/nyos.mp4

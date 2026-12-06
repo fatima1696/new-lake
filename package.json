@@ -1,0 +1,35 @@
+{
+  "name": "lake-nyos-explainer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "export": "tsx scripts/export-timeline.ts",
+    "validate": "node scripts/validate-all.mjs",
+    "framing": "tsx scripts/framing.ts",
+    "audio:sfx": "npm run export && python3 scripts/make_sfx.py",
+    "audio": "npm run export && python3 scripts/make_vo.py && npm run export && python3 scripts/make_sfx.py",
+    "still": "remotion still src/index.ts LakeNyos out/frame.png --frame=1200",
+    "still:cpu": "remotion still src/index.ts LakeNyos out/frame.png --frame=1200 --gl=swangle",
+    "render": "remotion render src/index.ts LakeNyos out/nyos.mp4 --scale=1.5 --concurrency=50%",
+    "render:cpu": "remotion render src/index.ts LakeNyos out/nyos.mp4 --scale=1.5 --gl=swangle --concurrency=2",
+    "render:test": "remotion render src/index.ts LakeNyos out/test.mp4 --gl=swangle --concurrency=2 --frames=1500-1650"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.15.19",
+    "@remotion/cli": "4.0.200",
+    "@remotion/google-fonts": "4.0.200",
+    "@remotion/three": "4.0.200",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.200",
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.3.0",
+    "@types/three": "0.160.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
